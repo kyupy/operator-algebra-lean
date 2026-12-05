@@ -9,6 +9,7 @@ For software and AI agents: [machine-readable catalog.json](catalog.json).
 | Result | Statement | Verification |
 | --- | --- | --- |
 | [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | The attained minimum defect is 0 or 2, in ordinary and normal variants. | Lean 4 + NanoDa · [v1.0.0 DOI](https://doi.org/10.5281/zenodo.24856654) |
+| [Fixed-target isomorphism for simple AF algebras](https://github.com/kyupy/af-isomorphism-index-lean) | The valid norm-program indices for one fixed simple monotracial AF algebra are lightface Σ¹₁-complete. | Lean 4 + NanoDa · [v1.0.0 DOI](https://doi.org/10.5281/zenodo.24866327) |
 
 ## Results
 
