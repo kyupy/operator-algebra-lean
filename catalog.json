@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "title": "Operator algebras in Lean",
+  "license": "Apache-2.0",
+  "updated": "2026-12-05",
+  "categories": {
+    "featured": {
+      "description": "Standalone results with independent documentation; category does not imply mathematical novelty"
+    },
+    "results": {
+      "description": "Completed, individually verified results and examples",
+      "index": "results/README.md"
+    },
+    "library": {
+      "description": "Reusable definitions, lemmas, and formalizations of known results",
+      "index": "library/README.md"
+    }
+  },
+  "entries": [
+    {
+      "id": "expectation-gap",
+      "category": "featured",
+      "title": "A 0–2 norm gap for conditional expectations",
+      "summary": "The attainable minimum operator-norm defect (also tested on self-adjoint unitaries) is 0 or 2. The normal variant is for a concrete inclusion on a common Hilbert space.",
+      "repository": "https://github.com/kyupy/expectation-gap-lean",
+      "commit": "0990fefa0ca244dd21d371b2b06374a4bb15f598",
+      "doi": "10.5281/zenodo.24856654",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "main_source": "mathlib-port/ExpectationGapTheorem.lean",
+      "symbols": [
+        "ExpectationGap.Theorem.ordinary",
+        "ExpectationGap.Theorem.normal"
+      ],
+      "verification": {
+        "status": "two_kernels_verified",
+        "lean": "4.36.0",
+        "independent_kernel": "NanoDa 0.4.17",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "report": "VERIFICATION.md"
+      },
+      "keywords": [
+        "operator algebras",
+        "conditional expectation",
+        "von Neumann algebra",
+        "C*-algebra",
+        "Lean 4"
+      ]
+    }
+  ]
+}
