@@ -49,7 +49,14 @@
         "von Neumann algebra",
         "C*-algebra",
         "Lean 4"
-      ]
+      ],
+      "links": {
+        "proof_guide": "https://github.com/kyupy/expectation-gap-lean/blob/main/PROOF-GUIDE.md",
+        "theorem": "https://github.com/kyupy/expectation-gap-lean/blob/main/THEOREM.md",
+        "verification": "https://github.com/kyupy/expectation-gap-lean/blob/main/VERIFICATION.md",
+        "reproduce": "https://github.com/kyupy/expectation-gap-lean/blob/main/REPLAY-FINAL.md",
+        "archive": "https://doi.org/10.5281/zenodo.24856654"
+      }
     },
     {
       "id": "af-isomorphism-index",
@@ -84,7 +91,14 @@
         "isomorphism index set",
         "lightface analytic hierarchy",
         "Lean 4"
-      ]
+      ],
+      "links": {
+        "proof_guide": "https://github.com/kyupy/af-isomorphism-index-lean/blob/main/PROOF-GUIDE.md",
+        "theorem": "https://github.com/kyupy/af-isomorphism-index-lean/blob/main/THEOREM.md",
+        "verification": "https://github.com/kyupy/af-isomorphism-index-lean/blob/main/VERIFICATION.md",
+        "reproduce": "https://github.com/kyupy/af-isomorphism-index-lean/blob/main/REPRODUCE.md",
+        "archive": "https://doi.org/10.5281/zenodo.24866327"
+      }
     },
     {
       "id": "expectation-stability",
