@@ -10,8 +10,8 @@ The theorem statements, source files, verification reports, and citation details
 
 | Result | Statement | Verification |
 | --- | --- | --- |
-| [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | The attained minimum defect is 0 or 2, in ordinary and normal variants. | [Lean theorem](https://github.com/kyupy/expectation-gap-lean/blob/main/mathlib-port/ExpectationGapTheorem.lean) · [Verification](https://github.com/kyupy/expectation-gap-lean/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.24856654) |
-| [Fixed-target isomorphism for simple AF algebras](https://github.com/kyupy/af-isomorphism-index-lean) | The valid norm-program indices for one fixed simple monotracial AF algebra are lightface Σ¹₁-complete. | [Theorem](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/THEOREM.md) · [Verification](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.24866327) |
+| [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | The attained minimum defect is 0 or 2, in ordinary and normal variants. | [Proof guide](https://github.com/kyupy/expectation-gap-lean/blob/main/PROOF-GUIDE.md) · [Theorem](https://github.com/kyupy/expectation-gap-lean/blob/main/THEOREM.md) · [Verification](https://github.com/kyupy/expectation-gap-lean/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.24856654) |
+| [Fixed-target isomorphism for simple AF algebras](https://github.com/kyupy/af-isomorphism-index-lean) | The valid norm-program indices for one fixed simple monotracial AF algebra are lightface Σ¹₁-complete. | [Proof guide](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/PROOF-GUIDE.md) · [Theorem](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/THEOREM.md) · [Verification](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.24866327) |
 
 ## Results
 
