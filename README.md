@@ -6,10 +6,12 @@ For software and AI agents: [machine-readable catalog.json](catalog.json).
 
 ## Featured
 
+The theorem statements, source files, verification reports, and citation details below are readable online without downloading the archives.
+
 | Result | Statement | Verification |
 | --- | --- | --- |
-| [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | The attained minimum defect is 0 or 2, in ordinary and normal variants. | Lean 4 + NanoDa · [v1.0.0 DOI](https://doi.org/10.5281/zenodo.24856654) |
-| [Fixed-target isomorphism for simple AF algebras](https://github.com/kyupy/af-isomorphism-index-lean) | The valid norm-program indices for one fixed simple monotracial AF algebra are lightface Σ¹₁-complete. | Lean 4 + NanoDa · [v1.0.0 DOI](https://doi.org/10.5281/zenodo.24866327) |
+| [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | The attained minimum defect is 0 or 2, in ordinary and normal variants. | [Lean theorem](https://github.com/kyupy/expectation-gap-lean/blob/main/mathlib-port/ExpectationGapTheorem.lean) · [Verification](https://github.com/kyupy/expectation-gap-lean/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.24856654) |
+| [Fixed-target isomorphism for simple AF algebras](https://github.com/kyupy/af-isomorphism-index-lean) | The valid norm-program indices for one fixed simple monotracial AF algebra are lightface Σ¹₁-complete. | [Theorem](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/THEOREM.md) · [Verification](https://github.com/kyupy/af-isomorphism-index-lean/blob/main/VERIFICATION.md) · [DOI](https://doi.org/10.5281/zenodo.24866327) |
 
 ## Results
 
@@ -23,4 +25,4 @@ For software and AI agents: [machine-readable catalog.json](catalog.json).
 
 ## Reading and citing
 
-Use the exact Lean declaration to identify a theorem and the versioned DOI to cite an archived artifact. Each result states its scope, verification status, and relevant prior work. Featured is an editorial label, not a claim of novelty or priority.
+Use the exact Lean declaration to identify a theorem and the versioned DOI to cite an archived artifact. Each result states its scope, verification status, and relevant prior work.
