@@ -1,5 +1,5 @@
 # Results
 
-完結した定理・反例・定数計算を、1テーマ1フォルダでまとめます。各項目に Lean ファイル、検証記録、先行研究を添えます。
+Self-contained theorems, counterexamples, and sharp calculations. Each entry gives the statement, Lean declarations, verification record, and relevant prior work.
 
-- 公開済みの単独成果は [Featured](../README.md) を参照。
+See also [Featured](../README.md#featured).

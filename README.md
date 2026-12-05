@@ -1,21 +1,23 @@
-# Operator algebras in Lean
+# Operator Algebras in Lean
 
-作用素環論のLean 4形式化。代表作、小さく完結した結果、再利用できる基盤を分けて公開します。
+An open collection of formally verified operator-algebra mathematics. The goal is to make statements easy to find, proofs easy to check, and components easy to reuse.
 
-For tools and AI agents: [machine-readable catalog.json](catalog.json).
+For software and AI agents: [machine-readable catalog.json](catalog.json).
 
-## Featured · 単独で読める成果
+## Featured
 
 | Result | Statement | Verification |
 | --- | --- | --- |
-| [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | 条件付き期待値の有無で最小誤差は 0 または 2。通常版・正規版。 | Lean 4 + NanoDa · [v1.0.0 DOI](https://doi.org/10.5281/zenodo.24856654) |
+| [A 0–2 norm gap for conditional expectations](https://github.com/kyupy/expectation-gap-lean) | The attained minimum defect is 0 or 2, in ordinary and normal variants. | Lean 4 + NanoDa · [v1.0.0 DOI](https://doi.org/10.5281/zenodo.24856654) |
 
-## Results · 定理・反例・厳密計算
+## Results
 
-[Results index](results/README.md) — 完結した小さな結果を、1テーマ1フォルダで公開します。
+[Results index](results/README.md) — self-contained theorems, counterexamples, and sharp calculations, one directory per topic.
 
-## Library · 再利用できる基盤
+## Library
 
-[Library index](library/README.md) — 定義、補題、既知定理の形式化をまとめます。
+[Library index](library/README.md) — reusable definitions, lemmas, and formalizations of known results.
 
-Featured は「まず読むなら」の目印です。結果の新規性を示す印ではありません。各成果には主張、Leanの入口、検証範囲と先行研究を記載します。公開は実際に検証した主張の範囲に限ります。
+## Reading and citing
+
+Use the exact Lean declaration to identify a theorem and the versioned DOI to cite an archived artifact. Each result states its scope, verification status, and relevant prior work. Featured is an editorial label, not a claim of novelty or priority.

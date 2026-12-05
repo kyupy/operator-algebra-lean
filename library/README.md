@@ -1,5 +1,5 @@
 # Library
 
-再利用できる定義・補題や既知定理のLean形式化をまとめます。既知の数学は出典を、移植に必要な依存はバージョンを記載します。
+Reusable definitions, lemmas, and formalizations of known results, with provenance and versioned dependencies.
 
-- 定理や定数計算は [Results](../results/README.md) を参照。
+See also [Results](../results/README.md).
