@@ -50,6 +50,107 @@
         "C*-algebra",
         "Lean 4"
       ]
+    },
+    {
+      "id": "expectation-stability",
+      "category": "results",
+      "title": "A sharp square-root bound for approximate expectations onto C(X)",
+      "summary": "Dense unique state extension; norm defect ≤√(2ε); a 2×2 witness attains the bound for every ε in [0,2].",
+      "repository": "https://github.com/kyupy/operator-algebra-lean",
+      "doi": "10.5281/zenodo.24857597",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "main_sources": [
+        "results/expectation-stability/CartanStability.lean",
+        "results/expectation-stability/CartanSharp.lean"
+      ],
+      "symbols": [
+        "CartanSharp.dense_unique_extension_stability",
+        "CartanSharp.positive_unital_sharp_family"
+      ],
+      "readme": "results/expectation-stability/README.md",
+      "verification": {
+        "status": "two_kernels_verified",
+        "lean": "4.36.0",
+        "independent_kernel": "NanoDa 0.4.17",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "report": "results/expectation-stability/AUDIT.md"
+      }
+    },
+    {
+      "id": "six-cycle-ucp",
+      "category": "results",
+      "title": "Exact classical and qubit approximation errors on the six-cycle",
+      "summary": "Sharp scalar Lipschitz defect: 1/6 through C², 5/36 through M₂. Both attained. Six points only.",
+      "repository": "https://github.com/kyupy/operator-algebra-lean",
+      "doi": "10.5281/zenodo.24857597",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "main_sources": [
+        "results/six-cycle-ucp/ClassicalUCP.lean",
+        "results/six-cycle-ucp/QubitCycleSix.lean",
+        "results/six-cycle-ucp/QubitDecoder.lean"
+      ],
+      "symbols": [
+        "CycleSix.classical_ucp_lipschitz_lower",
+        "CycleSix.classical_ucp_lipschitz_attaining",
+        "BlochSix.qubit_cycle_lipschitz_lower",
+        "BlochSix.qubit_cycle_attaining"
+      ],
+      "readme": "results/six-cycle-ucp/README.md",
+      "verification": {
+        "status": "two_kernels_verified",
+        "lean": "4.36.0",
+        "independent_kernel": "NanoDa 0.4.17",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "report": "results/six-cycle-ucp/AUDIT.md"
+      }
+    },
+    {
+      "id": "stationary-af-depth",
+      "category": "results",
+      "title": "An exact finite-stage embedding threshold for two stationary matrix systems",
+      "summary": "For n≥1, a trace-preserving unital *-embedding exists exactly when N≥2n in these systems. Finite-stage theorem only.",
+      "repository": "https://github.com/kyupy/operator-algebra-lean",
+      "doi": "10.5281/zenodo.24857597",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "main_sources": [
+        "results/stationary-af-depth/StationaryAFFinite.lean"
+      ],
+      "symbols": [
+        "StationaryAFDepth.tracePreserving_embedding_iff"
+      ],
+      "readme": "results/stationary-af-depth/README.md",
+      "verification": {
+        "status": "two_kernels_verified",
+        "lean": "4.36.0",
+        "independent_kernel": "NanoDa 0.4.17",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "report": "results/stationary-af-depth/AUDIT.md"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "collection-1",
+      "doi": "10.5281/zenodo.24857597",
+      "version": "1.0.0",
+      "metadata": "collection-1.json",
+      "readme": "COLLECTION-1.md",
+      "archive_sha256": "6fc99af1b276309aacd0e4cfa4ee6bcf90e1d75057357b111ef88133024afca3"
     }
   ]
 }

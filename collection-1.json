@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "collection_version": "1.0.0",
+  "project": "Operator Algebras in Lean",
+  "license": "Apache-2.0",
+  "verification": {
+    "lean": "4.36.0",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "independent_kernel": "NanoDa 0.4.17",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "results": [
+    {
+      "id": "expectation-stability",
+      "category": "results",
+      "title": "A sharp square-root bound for approximate expectations onto C(X)",
+      "scope": "Dense unique state extension; norm defect ≤√(2ε); a 2×2 witness attains the bound for every ε in [0,2].",
+      "main_sources": [
+        "results/expectation-stability/CartanStability.lean",
+        "results/expectation-stability/CartanSharp.lean"
+      ],
+      "symbols": [
+        "CartanSharp.dense_unique_extension_stability",
+        "CartanSharp.positive_unital_sharp_family"
+      ],
+      "readme": "results/expectation-stability/README.md",
+      "audit": "results/expectation-stability/AUDIT.md",
+      "nanoda_declarations_checked": 54802
+    },
+    {
+      "id": "six-cycle-ucp",
+      "category": "results",
+      "title": "Exact classical and qubit approximation errors on the six-cycle",
+      "scope": "Sharp scalar Lipschitz defect: 1/6 through C², 5/36 through M₂. Both attained. Six points only.",
+      "main_sources": [
+        "results/six-cycle-ucp/ClassicalUCP.lean",
+        "results/six-cycle-ucp/QubitCycleSix.lean",
+        "results/six-cycle-ucp/QubitDecoder.lean"
+      ],
+      "symbols": [
+        "CycleSix.classical_ucp_lipschitz_lower",
+        "CycleSix.classical_ucp_lipschitz_attaining",
+        "BlochSix.qubit_cycle_lipschitz_lower",
+        "BlochSix.qubit_cycle_attaining"
+      ],
+      "readme": "results/six-cycle-ucp/README.md",
+      "audit": "results/six-cycle-ucp/AUDIT.md",
+      "nanoda_declarations_checked": 56715
+    },
+    {
+      "id": "stationary-af-depth",
+      "category": "results",
+      "title": "An exact finite-stage embedding threshold for two stationary matrix systems",
+      "scope": "For n≥1, a trace-preserving unital *-embedding exists exactly when N≥2n in these systems. Finite-stage theorem only.",
+      "main_sources": [
+        "results/stationary-af-depth/StationaryAFFinite.lean"
+      ],
+      "symbols": [
+        "StationaryAFDepth.tracePreserving_embedding_iff"
+      ],
+      "readme": "results/stationary-af-depth/README.md",
+      "audit": "results/stationary-af-depth/AUDIT.md",
+      "nanoda_declarations_checked": 19914
+    }
+  ]
+}

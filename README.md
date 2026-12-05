@@ -14,6 +14,8 @@ For software and AI agents: [machine-readable catalog.json](catalog.json).
 
 [Results index](results/README.md) — self-contained theorems, counterexamples, and sharp calculations, one directory per topic.
 
+[Collection 1](COLLECTION-1.md) contains three two-kernel-verified developments. [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.24857597) · [machine-readable collection metadata](collection-1.json).
+
 ## Library
 
 [Library index](library/README.md) — reusable definitions, lemmas, and formalizations of known results.
