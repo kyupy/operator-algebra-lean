@@ -52,6 +52,41 @@
       ]
     },
     {
+      "id": "af-isomorphism-index",
+      "category": "featured",
+      "title": "A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete",
+      "summary": "Valid norm-program indices of presentations of one fixed simple unital monotracial AF algebra form a lightface Σ¹₁-complete set under primitive-recursive many-one reductions. The hard family shares the target's specified finitary tracial norm-ball sentence values.",
+      "repository": "https://github.com/kyupy/af-isomorphism-index-lean",
+      "commit": "c8a4637e39a7fc741aff79b53bf4a968e0ccfee9",
+      "doi": "10.5281/zenodo.24866327",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "main_source": "lean/AFExactSemanticIndexComplete.lean",
+      "symbols": [
+        "AFExactUpper.genuine_arithmetic_complete",
+        "AFExactUpper.genuine_upper"
+      ],
+      "verification": {
+        "status": "two_kernels_verified",
+        "lean": "4.36.0",
+        "independent_kernel": "NanoDa 0.4.17",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "report": "VERIFICATION.md"
+      },
+      "keywords": [
+        "operator algebras",
+        "simple AF algebras",
+        "computable presentations",
+        "isomorphism index set",
+        "lightface analytic hierarchy",
+        "Lean 4"
+      ]
+    },
+    {
       "id": "expectation-stability",
       "category": "results",
       "title": "A sharp square-root bound for approximate expectations onto C(X)",
